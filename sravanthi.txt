@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance System</title>
+</head>
+<body>
+
+<h2>Online Attendance</h2>
+
+<form>
+    Name: <input type="text" required><br><br>
+
+    Roll No: <input type="text" required><br><br>
+
+    Status:
+    <select>
+        <option>Present</option>
+        <option>Absent</option>
+    </select><br><br>
+
+    <button>Submit</button>
+</form>
+
+</body>
+</html>
